@@ -1,0 +1,95 @@
+Week 1 — Web fundamentals & environment (Objectives: HTML/CSS, Git)
+What to learn: semantic HTML, responsive CSS (flexbox/grid), basic accessibility, developer tools. Install Node.js & Git, create GitHub account.
+Practice: build a 1-page responsive portfolio (mobile + desktop).
+Resources: MDN Web Docs (HTML/CSS/JS reference). 
+MDN Web Docs
+
+Week 2 — JavaScript deep dive (ES6+, async)
+What to learn: variables, scope, functions, arrays/objects, ES6 features (let/const, arrow functions, destructuring, modules), promises, async/await, fetch API.
+Practice: small exercises (array methods, fetch from public API, DOM manipulation). Use MDN for reference. 
+MDN Web Docs
+
+Week 3 — Node.js & NPM (server basics)
+What to learn: Node runtime, REPL, modules, package.json, nodemon, environment vars.
+Practice: build a simple CLI or HTTP server that serves JSON.
+Resources: a hands-on Node course (recommended: Complete Node.js Developer Course). 
+Udemy
+
+Week 4 — Express & REST APIs
+What to learn: Express routing, middleware, error handling, REST principles, Postman.
+Practice: build a CRUD REST API (notes/todos) with in-memory storage; document endpoints in README.
+Resource hint: follow Express sections in Node course + free tutorials. 
+Udemy
+
+Week 5 — MongoDB & Mongoose (database)
+What to learn: MongoDB basics, Atlas (cloud), Mongoose schemas, queries, indexes.
+Practice: replace in-memory storage with MongoDB Atlas; implement CRUD with Mongoose.
+Resources: MongoDB University learning paths / courses. 
+learn.mongodb.com
++1
+
+Week 6 — Auth, security, file uploads
+What to learn: password hashing (bcrypt), JWT, sessions, CORS, validation, rate limiting.
+Practice: add signup/login to your API; protect routes; implement role guard (user/admin).
+Resources: tutorials on JWT+Express (many free guides; also part of MERN videos). 
+FreeCodeCamp
+
+Week 7 — React fundamentals (components & hooks)
+What to learn: create-react-app / Vite, JSX, props/state, useEffect, useState, component composition.
+Practice: rebuild the portfolio as a React app + create a Todo UI that calls your API.
+Resources: comprehensive React course (e.g., Maximilian Schwarzmüller). 
+Udemy
+
+Week 8 — React advanced (routing, forms, context)
+What to learn: React Router, form handling, controlled components, Context API, basic performance (memo).
+Practice: implement frontend routing and protected routes (login required pages).
+
+Week 9 — State management & client caching
+What to learn: global state patterns, Redux/RTK (or Context + useReducer), React Query basics for server state (optional).
+Practice: integrate Redux or RTK into one project (auth + UI state).
+Tip: Redux Toolkit shortens boilerplate — use that when you scale.
+
+Week 10 — Connect frontend ↔ backend (full-stack)
+What to learn: CORS, JWT storage best practices (httpOnly cookies vs localStorage), axios/fetch, file upload to cloud (optional).
+Practice: build a fullstack app (e.g., notes app or simple e-commerce backend + frontend) and make all CRUD flow end-to-end.
+
+
+Week 11 — Deployment, testing & performance
+What to learn: deploy backend (Render/Heroku or your choice), deploy frontend (Vercel/Netlify), environment variables, basic testing (Jest for Node, React Testing Library for React), logging/monitoring.
+Practice: deploy your fullstack app, add at least 5 unit tests and 2 integration tests.
+Resource examples: freeCodeCamp MERN tutorials show deploy steps. 
+FreeCodeCamp
+
+Week 12 — Capstone project + polish portfolio
+Goal: build & deploy a polished capstone (marketplace, blog with auth+uploads, or chat app). Add README, architecture diagram, demo video (2–3 mins).
+Deliverables checklist: GitHub repo with commits, deployed URL, README with setup + features, short demo GIF or video.
+Sample daily templates
+
+
+
+
+freeCodeCamp MERN tutorials (YouTube & articles) — beginner → fullstack walkthroughs, great for project builds and deployment examples. 
+FreeCodeCamp
++1
+MongoDB University — official free courses for MongoDB + Atlas; follow their “Node.js Developer” path for real skills. 
+learn.mongodb.com
++1
+
+MDN Web Docs — canonical, up-to-date reference for JS/HTML/CSS; use it daily for language features and APIs. 
+MDN Web Docs
+React — The Complete Guide (Maximilian Schwarzmüller) — comprehensive paid course for React, hooks, routing, Next.js coverage (good when you want deep React). 
+Udemy
+The Complete Node.js Developer Course (Andrew Mead / similar) — project based Node/Express/Mongoose workflows and deployment practices. 
+Udemy
+YouTube tutors: Traversy Media, Net Ninja — excellent free crash courses and bite-size tutorials (use for patterns & quick fixes). 
+Class Central
+
+Tools & recommended setup
+Editor: VS Code + recommended extensions (ESLint, Prettier).
+Git & GitHub: push commits often; learn branching and PRs.
+
+Node & NPM or PNPM/Yarn.
+MongoDB Atlas (free tier) for DB. 
+learn.mongodb.com
+Deployment: Vercel for React, Render/Vercel/Heroku for Node backend.
+
